@@ -1,9 +1,10 @@
-#Welcome to the blackhole wiki!
+#Welcome to the Blackhole Wiki!
 
 This wiki will be used to document this application, its features, how it works, how you can use it, and how you can help make it better. The documentation here will be changing periodically so please come back for updates.
 
 ##What is Blackhole?
 
+Blackhole is an Enterprise-Level Double-Entry Accounting system that runs in a web browser and when hosted publicly could be used by enterprises, small business owners, entrepreneurs, consultants, multiple accountants, bookkeepers, or anyone that has been preauthorized to use the application and its data. If this application is hosted publicly, it can be made available on the world-wide web (Internet) and accessible anywhere. The application will be hosted soon for demonstration and public awareness. Stay tuned. We hope to replace that little green box many businesses buy every year.
 
 ##Technical Architecture
 
