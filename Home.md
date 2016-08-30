@@ -13,3 +13,24 @@ The blackhole application is a JHipster-generated Spring-Boot application that u
 I firmly believe that Java now ends with the RestController. This application names its REST controller EntityResource.java and implements the controller using Spring. JHipster generates a LOT of code and there is no reason for me to change the naming convention. I am, however customizing everything as I add domain entities and feature improvements. JHipster can continue to generate new entities using a Yeoman sub-generator. There does come a time when JHipster scaffolding ends and you have to take the reins on new development.
 
 I chose MySQL for data storage but the application can be changed to use other relational databases and even NoSQL choices such as Mongo or Cassandra. The schema is well kept using Liquibase.
+
+Testing syntax hilight
+
+```javascript
+/**
+* recommended
+*
+* no globals are left behind
+*/
+
+// logger.js
+(function() {
+    'use strict';
+
+    angular
+        .module('app')
+        .factory('logger', logger);
+
+    function logger() { }
+})();
+```
