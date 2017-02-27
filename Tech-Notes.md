@@ -6,4 +6,4 @@ The way to go here would be to follow the ISO-4217 standard for international cu
 
 # Reporting
 
-Here's a solution for PDF generation of a <div> tag: [http://stackoverflow.com/questions/34049956/generate-pdf-from-html-using-pdfmake-in-angularjs](http://stackoverflow.com/questions/34049956/generate-pdf-from-html-using-pdfmake-in-angularjs)
+Here's a solution for PDF generation of a div tag: [http://stackoverflow.com/questions/34049956/generate-pdf-from-html-using-pdfmake-in-angularjs](http://stackoverflow.com/questions/34049956/generate-pdf-from-html-using-pdfmake-in-angularjs)
