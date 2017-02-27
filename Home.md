@@ -1,4 +1,4 @@
-#Welcome to the Blackhole Wiki!
+#Welcome to the Blackhole Wiki
 
 This wiki will be used to document this application, its features, how it works, how you can use it, and how you can help make it better. The documentation here will be changing periodically so please come back for updates.
 
